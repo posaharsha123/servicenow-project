@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="cmn_schedule">
+    <cmn_schedule action="INSERT_OR_UPDATE">
+        <cal_type/>
+        <calendar_name>Diwali Holiday</calendar_name>
+        <description/>
+        <document/>
+        <document_key/>
+        <is_legacy_schedule>true</is_legacy_schedule>
+        <label>Diwali Holiday</label>
+        <name>Diwali Holiday</name>
+        <parent display_value="Year">017d95a353f3001076bcddeeff7b121a</parent>
+        <plural_label/>
+        <read_only>false</read_only>
+        <sys_class_name>cmn_schedule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-17 17:35:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7a47dc5b83203210a5a16750ceaad374</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Diwali Holiday</sys_name>
+        <sys_package display_value="Training Content Management" source="x_1840017_traini_0">06bae3fa83a8b210a5a16750ceaad3bf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">06bae3fa83a8b210a5a16750ceaad3bf</sys_scope>
+        <sys_update_name>cmn_schedule_7a47dc5b83203210a5a16750ceaad374</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-17 17:49:12</sys_updated_on>
+        <time_zone>Europe/Berlin</time_zone>
+        <type/>
+    </cmn_schedule>
+</record_update>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2a2eeffe83a8b210a5a16750ceaad312" label="Topic" max_length="40" name="x_1840017_traini_0_topic" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="refernce" max_length="32" name="refernce" reference="x_1840017_traini_0_topic" type="reference"/>
+        <index name="index">
+            <element name="refernce"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
